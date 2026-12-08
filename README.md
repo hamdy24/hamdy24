@@ -222,6 +222,8 @@
 
 I built Ghost Logger to make debugging easier when logs get long, sessions get complicated, or you need diagnostics from a real device.
 
+<div align="center">
+
 | Capability | What it does |
 |:--|:--|
 | Console logging | Colored output, emoji levels, and long-message chunking |
@@ -230,6 +232,8 @@ I built Ghost Logger to make debugging easier when logs get long, sessions get c
 | Retention | Automatically clean up old log files |
 | Crash reporting | Pluggable interface for Crashlytics, Sentry, or a custom reporter |
 | Output | Supports `print` and `developer.log` |
+
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-1f6feb?style=flat-square" alt="Supported platforms"/>
@@ -289,12 +293,14 @@ I work across the development process, from understanding requirements and plann
 
 <h2 align="center">GITHUB ACTIVITY</h2>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hamdy24&bg_color=0d1117&color=c9d1d9&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-</div>
+<!-- ACTIVITY:START -->
+
+<p align="center"><sub>Activity graphs appear here after the first workflow run.</sub></p>
+
+<!-- ACTIVITY:END -->
 
 <p align="center">
-  <sub>I use GitHub for personal projects and professional engineering work. The graph shows the last 31 days and may not include all private activity.</sub>
+  <sub>Updated daily. Open a year to see earlier activity.</sub>
 </p>
 
 ---
