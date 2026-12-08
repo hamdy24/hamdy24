@@ -1,110 +1,320 @@
+ 
+<!--
+  HAMDY AOUF | GitHub Profile README
+  Visual direction: dark engineering portfolio
+-->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Hamdy%20Aouf&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=fff" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0d1117,55:172554,100:1d4ed8&text=Hamdy%20Aouf&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Mobile%20Engineer%20%7C%20Flutter%20%26%20Android&descAlignY=58&descSize=17&animation=fadeIn" alt="Hamdy Aouf | Mobile Engineer" />
+
+  <p>
+    <a href="https://hamdy-aouf.duckdns.org">
+      <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="https://github.com/hamdy24">
+      <img src="https://img.shields.io/badge/GITHUB-Projects-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    </a>
+    <a href="https://www.linkedin.com/in/hamdy-aouf">
+      <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+  </p>
+
+  <p>
+    I build mobile products, work close to the backend, and enjoy the tricky parts where apps meet real systems.
+    <br/>
+    My main tools are <strong>Flutter</strong> and <strong>Kotlin</strong>.
+  </p>
+
+  <br/>
+
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,spring,java,python,django,firebase,supabase,postgres,githubactions,git,gradle,jenkins,mongodb,mysql,nodejs&perline=6" alt="Technologies I work with"/>
 </div>
 
-<h3 align="center">Full-Stack Mobile Engineer | Flutter Expert | DevOps Architect</h3>
-<h4 align="center">Building production-grade mobile and backend systems with a focus on scalability and automation</h4>
+---
+
+<h2 align="center">FEATURED WORK</h2>
+<p align="center">A few projects and engineering problems worth a closer look.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / POS NFC Bridge</h3>
+      <p><strong>Kotlin · Android SDK · Flutter</strong></p>
+      <p>
+        Connected a Flutter app to the NFC capabilities of Wisecards T80/Z85 POS terminals.
+        I built the native Kotlin layer around the vendor SDK, tested it on physical devices,
+        and worked with the vendor team to resolve integration blockers.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/PROFESSIONAL%20WORK-Shipped-238636?style=flat-square" alt="Shipped"/>
+        <img src="https://img.shields.io/badge/NFC-Read%20%2F%20Write-1f6feb?style=flat-square" alt="NFC read and write"/>
+      </p>
+      <p><sub>Company-owned source code. This was an NFC card read/write integration.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / Rukn</h3>
+      <p><strong>Flutter · Riverpod · Supabase · Firebase</strong></p>
+      <p>
+        A shared space for couples, families, partners, or teams to manage inventory,
+        goals, shopping lists, and purchases together. Built with real-time sync,
+        role-based workspaces, and an offline shopping mode.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/PERSONAL%20PROJECT-In%20development-8957e5?style=flat-square" alt="In development"/>
+        <a href="https://github.com/hamdy24/rukn">
+          <img src="https://img.shields.io/badge/SOURCE-GitHub-171717?style=flat-square&logo=github" alt="Rukn source code"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / Goalink</h3>
+      <p><strong>Kotlin · Jetpack Compose · Spring Boot</strong></p>
+      <p>
+        A native Android team project-management app. The interesting parts include
+        resolving authentication race conditions, building a Kotlin backend,
+        and setting up a multi-workflow GitHub Actions release pipeline.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/ANDROID-Native-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Native Android"/>
+        <img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+      </p>
+      <p><sub>Published on Google Play.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / 3afya</h3>
+      <p><strong>Flutter · Django · Python · Gemini API</strong></p>
+      <p>
+        A patient-doctor platform for managing health history and sharing medical
+        information. I built the app and backend, including AI chat flows,
+        OCR-based document analysis, and structured AI-generated insights.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/FLUTTER-Mobile-02569B?style=flat-square&logo=flutter" alt="Flutter"/>
+        <img src="https://img.shields.io/badge/BACKEND-Django-092E20?style=flat-square&logo=django" alt="Django"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">UNDER THE HOOD</h2>
+<p align="center">A closer look at a few of the engineering decisions behind the projects.</p>
+
+<details open>
+  <summary><strong>POS terminal integration | Flutter to native Android</strong></summary>
+  <br/>
+  
+  ```mermaid
+  flowchart LR
+      A["Flutter App"] --> B["Android Bridge"]
+      B --> C["Kotlin Layer"]
+      C --> D["POS Vendor SDK"]
+      D --> E["NFC Card"]
+  ```
+
+  The Flutter app needed access to NFC card operations exposed by the terminal vendor's Android SDK. I handled the native layer and the communication between Flutter and the SDK.
+</details>
+
+<details>
+  <summary><strong>Rukn | shared data and notifications</strong></summary>
+  <br/>
+
+  ```mermaid
+  flowchart TB
+      A["Flutter App"] --> B["Riverpod"]
+      B --> C["Application Features"]
+      C --> D["Supabase Auth"]
+      C --> E["PostgreSQL + RLS"]
+      E --> F["Supabase Realtime"]
+      E --> G["Database Triggers"]
+      G --> H["Firebase Cloud Messaging"]
+  ```
+
+  Supabase handles authentication, database access policies, and real-time updates. Database triggers dispatch push notifications through Firebase Cloud Messaging.
+</details>
+
+<details>
+  <summary><strong>Goalink | automated checks and release workflow</strong></summary>
+  <br/>
+
+  ```mermaid
+  flowchart TD
+      A["Code change"] --> B["CI: tests and lint"]
+      B --> C["Build and sign"]
+      C --> D["Upload to Play internal track"]
+      D --> E["Promote release"]
+      E --> F["Manual Send for review"]
+  ```
+
+  The pipeline also has a workflow for updating store listing details as a draft.
+</details>
+
+---
+
+<h2 align="center">PRODUCT WORK</h2>
+<p align="center">Mobile apps built for real users, with the backend and delivery work that goes with them.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Car Auction</h3>
+      <p><strong>Flutter · Spring Boot · OpenAPI · CI/CD</strong></p>
+      <p>
+        Car marketplace and auction experience covering auction discovery,
+        filtering, car details, purchase requests, and push notifications.
+      </p>
+      <ul>
+        <li>Generated API clients from Swagger/OpenAPI specifications.</li>
+        <li>Worked across Flutter, Spring Boot services, and deployment pipelines.</li>
+        <li>Delivered an early production MVP in under six weeks.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Google%20Play-1K%2B%20downloads-238636?style=flat-square&logo=googleplay&logoColor=white" alt="1K+ Google Play downloads"/>
+      </p>
+      <sub>Available on Google Play and the App Store.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Z-Store</h3>
+      <p><strong>Flutter · Codemagic · Firebase Crashlytics</strong></p>
+      <p>
+        Two connected applications: a customer shopping app and a Flutter admin app.
+        I worked on both sides, from product discovery and checkout to store operations
+        and sales analytics.
+      </p>
+      <ul>
+        <li>Customer catalog, cart, coupons, wishlist, tracking, and support.</li>
+        <li>Admin product, offer, shipping, user, and sales management.</li>
+        <li>Codemagic delivery pipelines, pagination, and Crashlytics.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Google%20Play-500%2B%20downloads-238636?style=flat-square&logo=googleplay&logoColor=white" alt="500+ Google Play downloads"/>
+      </p>
+      <sub>Available on Google Play and the App Store.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">OPEN SOURCE</h2>
+
+<div align="center">
+  <h3>Ghost Logger</h3>
+  <p><strong>A logging and diagnostics toolkit for Flutter and Dart.</strong></p>
+  <p>
+    <a href="https://pub.dev/packages/ghost_logger">
+      <img src="https://img.shields.io/pub/v/ghost_logger?color=02569B&label=pub.dev&logo=dart" alt="Ghost Logger version"/>
+    </a>
+    <a href="https://pub.dev/packages/ghost_logger/score">
+      <img src="https://img.shields.io/pub/points/ghost_logger?color=238636&label=pub%20points" alt="Ghost Logger pub points"/>
+    </a>
+    <a href="https://github.com/hamdy24/ghost_logger">
+      <img src="https://img.shields.io/badge/Source-GitHub-171717?logo=github" alt="Ghost Logger repository"/>
+    </a>
+  </p>
+</div>
+
+I built Ghost Logger to make debugging easier when logs get long, sessions get complicated, or you need diagnostics from a real device.
+
+| Capability | What it does |
+|:--|:--|
+| Console logging | Colored output, emoji levels, and long-message chunking |
+| File logging | Persistent logs organized by level and session |
+| Export | Export the current session or all stored sessions |
+| Retention | Automatically clean up old log files |
+| Crash reporting | Pluggable interface for Crashlytics, Sentry, or a custom reporter |
+| Output | Supports `print` and `developer.log` |
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hamdy24&label=Profile%20Views&color=0891b2&style=flat-square" alt="Profile views" />
-  <a href="https://pub.dev/publishers/yourdomain.com/packages"><img src="https://img.shields.io/badge/pub.dev-packages-02569B?style=flat-square&logo=dart" alt="pub.dev packages" /></a>
+  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-1f6feb?style=flat-square" alt="Supported platforms"/>
+  <img src="https://img.shields.io/badge/pub%20points-160%2F160-238636?style=flat-square" alt="160 out of 160 pub points"/>
+  <br/>
+  <sub>File logging is not available on Web.</sub>
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a **full-stack mobile engineer** with deep expertise in Flutter mobile development, backend architecture, and DevOps infrastructure. Currently working as full-time engineer at ZagSystems Company, building and deploying multiple production systems while continuously learning and improving myself.
-
-🔭 **Currently Working On:**
-- Z-Store (E-commerce & Project Management Platform)
-- Car Auction Platform with Real-time Bidding
-- Supplier Management System
-- Publishing and maintaining open-source Flutter packages on pub.dev
-
-🏗️ **Technical Focus:**
-- Cross-platform mobile development with Flutter/Dart
-- Backend API architecture and microservices
-- CI/CD pipeline automation with Docker & Jenkins
-- Linux server administration and infrastructure optimization
-
-💡 **Open to:**
-- Technical architecture discussions
-- Code reviews and collaborative problem-solving
-- Open-source contributions and package collaborations
-
----
-
-## 🛠️ Tech Stack
-
-### **Core Technologies**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### **DevOps & Infrastructure**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### **Backend & Databases**
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-
-### **Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Melos](https://img.shields.io/badge/Melos-02569B?style=for-the-badge&logo=dart&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
+<h2 align="center">MY TOOLKIT</h2>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hamdy24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamdy24&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <h3>Mobile</h3>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" alt="Mobile technologies"/>
+  <br/><br/>
+  <h3>Backend and data</h3>
+  <img src="https://skillicons.dev/icons?i=spring,java,python,django,nodejs,postgres,mysql,mongodb,firebase,supabase" alt="Backend and database technologies"/>
+  <br/><br/>
+  <h3>Delivery and tooling</h3>
+  <img src="https://skillicons.dev/icons?i=githubactions,docker,jenkins,git,github" alt="Development and delivery tools"/>
 </div>
+
+<p align="center">
+  <sub>Also working with Riverpod, Cubit, BLoC, Provider, Jetpack Compose, Coroutines, Hilt, Flow, OpenAPI, Swagger, JUnit, Mockito, and Turbine.</sub>
+</p>
+
+---
+
+<h2 align="center">A LITTLE ABOUT HOW I WORK</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h2>8</h2>
+      <strong>Projects led</strong>
+      <br/>
+      <sub>Across professional work</sub>
+    </td>
+    <td align="center" width="33%">
+      <h2>40+</h2>
+      <strong>Interns mentored</strong>
+      <br/>
+      <sub>Across multiple programs</sub>
+    </td>
+    <td align="center" width="33%">
+      <h2>3</h2>
+      <strong>Client markets</strong>
+      <br/>
+      <sub>Egypt, Ghana, and UAE</sub>
+    </td>
+  </tr>
+</table>
+
+I work across the development process, from understanding requirements and planning implementation to architecture decisions, code reviews, releases, and production support. I enjoy staying hands-on while helping a team move a product forward.
+
+---
+
+<h2 align="center">GITHUB ACTIVITY</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamdy24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hamdy24&bg_color=0d1117&color=c9d1d9&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 </div>
 
----
-
-## 🏆 Highlighted Projects
-
-### 📦 Published Packages
-Check out my Flutter packages on [pub.dev](https://pub.dev/packages/ghost_logger) - contributing to the Flutter ecosystem with production-tested solutions.
-
-### 🚀 Production Systems
-- **ZStore**: Full-stack e-commerce and project management platform
-- **Car Auction Platform**: Real-time bidding system with advanced state management
-- **Supplier Management**: Enterprise-grade supply chain solution
-- **CI/CD Infrastructure**: Automated deployment pipelines serving multiple production apps
-
----
-
-## 📫 Let's Connect
-
-<p align="left">
-  <a href="mailto:hamdy.aouf.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://linkedin.com/in/hamdy-aouf"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://discord.gg/0762"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<p align="center">
+  <sub>I use GitHub for personal projects and professional engineering work. This third-party graph may not include all private activity.</sub>
 </p>
 
 ---
 
 <div align="center">
-  <i>💬 Open to collaboration on interesting projects, code reviews, and technical discussions</i>
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:1d4ed8,50:172554,100:0d1117" alt=""/>
+  <h2>Have an interesting mobile problem?</h2>
+  <p>I'm always happy to talk about Flutter, Android, integrations, or building a product from the ground up.</p>
+  <p><strong>Take a look at my portfolio, or get in touch.</strong></p>
+  <p>
+    <a href="https://hamdy-aouf.duckdns.org">
+      <img src="https://img.shields.io/badge/EXPLORE-Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="mailto:hamdy.aouf.dev@gmail.com">
+      <img src="https://img.shields.io/badge/CONTACT-Email-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/hamdy-aouf">LinkedIn</a>
+    ·
+    <a href="https://github.com/hamdy24">GitHub</a>
+    ·
+    <a href="https://pub.dev/packages/ghost_logger">Ghost Logger</a>
+  </p>
 </div>
