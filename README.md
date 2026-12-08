@@ -295,7 +295,39 @@ I work across the development process, from understanding requirements and plann
 
 <!-- ACTIVITY:START -->
 
-<p align="center"><sub>Activity graphs appear here after the first workflow run.</sub></p>
+<div align="center">
+  <img width="100%" src="./assets/activity/2026.svg" alt="GitHub activity in 2026"/>
+</div>
+
+<details>
+  <summary><strong>2025</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2025.svg" alt="GitHub activity in 2025"/>
+</details>
+
+<details>
+  <summary><strong>2024</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2024.svg" alt="GitHub activity in 2024"/>
+</details>
+
+<details>
+  <summary><strong>2023</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2023.svg" alt="GitHub activity in 2023"/>
+</details>
+
+<details>
+  <summary><strong>2022</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2022.svg" alt="GitHub activity in 2022"/>
+</details>
+
+<details>
+  <summary><strong>2021</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2021.svg" alt="GitHub activity in 2021"/>
+</details>
 
 <!-- ACTIVITY:END -->
 
