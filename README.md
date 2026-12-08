@@ -1,21 +1,20 @@
- 
 <!--
   HAMDY AOUF | GitHub Profile README
   Visual direction: dark engineering portfolio
 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0d1117,55:172554,100:1d4ed8&text=Hamdy%20Aouf&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Mobile%20Engineer%20%7C%20Flutter%20%26%20Android&descAlignY=58&descSize=17&animation=fadeIn" alt="Hamdy Aouf | Mobile Engineer" />
+  <img width="100%" src="./assets/header.svg" alt="Hamdy Aouf | Mobile Engineer, Flutter and Android" />
 
   <p>
     <a href="https://hamdy-aouf.duckdns.org">
       <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
     </a>
-    <a href="https://github.com/hamdy24">
-      <img src="https://img.shields.io/badge/GITHUB-Projects-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
     <a href="https://www.linkedin.com/in/hamdy-aouf">
       <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:hamdy.aouf.dev@gmail.com">
+      <img src="https://img.shields.io/badge/EMAIL-Say%20hello-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
 
@@ -25,9 +24,13 @@
     My main tools are <strong>Flutter</strong> and <strong>Kotlin</strong>.
   </p>
 
-  <br/>
-
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,spring,java,python,django,firebase,supabase,postgres,githubactions,git,gradle,jenkins,mongodb,mysql,nodejs&perline=6" alt="Technologies I work with"/>
+  <p>
+    <a href="#featured-work">Featured work</a> ·
+    <a href="#under-the-hood">Under the hood</a> ·
+    <a href="#product-work">Product work</a> ·
+    <a href="#open-source">Open source</a> ·
+    <a href="#my-toolkit">Toolkit</a>
+  </p>
 </div>
 
 ---
@@ -49,7 +52,7 @@
         <img src="https://img.shields.io/badge/PROFESSIONAL%20WORK-Shipped-238636?style=flat-square" alt="Shipped"/>
         <img src="https://img.shields.io/badge/NFC-Read%20%2F%20Write-1f6feb?style=flat-square" alt="NFC read and write"/>
       </p>
-      <p><sub>Company-owned source code. This was an NFC card read/write integration.</sub></p>
+      <p><sub>Company-owned source code.</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 / Rukn</h3>
@@ -230,7 +233,6 @@ I built Ghost Logger to make debugging easier when logs get long, sessions get c
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-1f6feb?style=flat-square" alt="Supported platforms"/>
-  <img src="https://img.shields.io/badge/pub%20points-160%2F160-238636?style=flat-square" alt="160 out of 160 pub points"/>
   <br/>
   <sub>File logging is not available on Web.</sub>
 </p>
@@ -247,7 +249,7 @@ I built Ghost Logger to make debugging easier when logs get long, sessions get c
   <img src="https://skillicons.dev/icons?i=spring,java,python,django,nodejs,postgres,mysql,mongodb,firebase,supabase" alt="Backend and database technologies"/>
   <br/><br/>
   <h3>Delivery and tooling</h3>
-  <img src="https://skillicons.dev/icons?i=githubactions,docker,jenkins,git,github" alt="Development and delivery tools"/>
+  <img src="https://skillicons.dev/icons?i=githubactions,docker,jenkins,gradle,git,github" alt="Development and delivery tools"/>
 </div>
 
 <p align="center">
@@ -288,20 +290,19 @@ I work across the development process, from understanding requirements and plann
 <h2 align="center">GITHUB ACTIVITY</h2>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hamdy24&bg_color=0d1117&color=c9d1d9&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hamdy24&bg_color=0d1117&color=c9d1d9&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 </div>
 
 <p align="center">
-  <sub>I use GitHub for personal projects and professional engineering work. This third-party graph may not include all private activity.</sub>
+  <sub>I use GitHub for personal projects and professional engineering work. The graph shows the last 31 days and may not include all private activity.</sub>
 </p>
 
 ---
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=130&color=0:1d4ed8,50:172554,100:0d1117" alt=""/>
+  <img width="100%" src="./assets/footer.svg" alt=""/>
   <h2>Have an interesting mobile problem?</h2>
   <p>I'm always happy to talk about Flutter, Android, integrations, or building a product from the ground up.</p>
-  <p><strong>Take a look at my portfolio, or get in touch.</strong></p>
   <p>
     <a href="https://hamdy-aouf.duckdns.org">
       <img src="https://img.shields.io/badge/EXPLORE-Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
@@ -309,12 +310,5 @@ I work across the development process, from understanding requirements and plann
     <a href="mailto:hamdy.aouf.dev@gmail.com">
       <img src="https://img.shields.io/badge/CONTACT-Email-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/hamdy-aouf">LinkedIn</a>
-    ·
-    <a href="https://github.com/hamdy24">GitHub</a>
-    ·
-    <a href="https://pub.dev/packages/ghost_logger">Ghost Logger</a>
   </p>
 </div>
