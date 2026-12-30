@@ -388,7 +388,7 @@
 <rect x="845.2" y="160" width="12" height="12" rx="3" fill="#3b82f6"><title>2026-12-27: 9</title></rect>
 <rect x="845.2" y="175" width="12" height="12" rx="3" fill="#161b22"><title>2026-12-28: 0</title></rect>
 <rect x="845.2" y="190" width="12" height="12" rx="3" fill="#161b22"><title>2026-12-29: 0</title></rect>
-<rect x="845.2" y="205" width="12" height="12" rx="3" fill="#11161d"></rect>
+<rect x="845.2" y="205" width="12" height="12" rx="3" fill="#161b22"><title>2026-12-30: 0</title></rect>
 <rect x="845.2" y="220" width="12" height="12" rx="3" fill="#11161d"></rect>
 <text x="32" y="292" font-size="13" fill="#c9d1d9" >Contributions per month</text>
 <rect x="38" y="362" width="46" height="4" rx="3" fill="#3b82f6"/>
