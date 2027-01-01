@@ -296,8 +296,14 @@ I work across the development process, from understanding requirements and plann
 <!-- ACTIVITY:START -->
 
 <div align="center">
-  <img width="100%" src="./assets/activity/2026.svg" alt="GitHub activity in 2026"/>
+  <img width="100%" src="./assets/activity/2027.svg" alt="GitHub activity in 2027"/>
 </div>
+
+<details>
+  <summary><strong>2026</strong></summary>
+  <br/>
+  <img width="100%" src="./assets/activity/2026.svg" alt="GitHub activity in 2026"/>
+</details>
 
 <details>
   <summary><strong>2025</strong></summary>
